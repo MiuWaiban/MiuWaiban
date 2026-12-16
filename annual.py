@@ -100,7 +100,7 @@ def main():
 
     terrains = count_files("daily-terrain", "terrain/", ".jpg")
     projections = count_files("daily-map-projection", "maps/", ".jpg")
-    starmaps = count_files("daily-starmap", "sky/", ".png")
+    starmaps = count_files("daily-sky", "sky/", ".png")
     puzzles = count_files("daily-puzzle", "puzzles/", ".png")
     musics = count_files("daily-music", "music/", ".wav")
     wikis = count_files("wiki-daily", "entries/", ".md")
