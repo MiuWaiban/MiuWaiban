@@ -1,0 +1,26 @@
+name: 今日状态卡
+on:
+  schedule:
+    - cron: "17 1 * * *"
+    - cron: "7 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: today-card
+  cancel-in-progress: false
+jobs:
+  today:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: 生成今日状态卡并刷新图册
+        run: python3 today.py
+      - name: 提交更新
+        run: |
+          git config user.name "MiuWaiban"
+          git config user.email "369695185+MiuWaiban@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "无变化"; exit 0; fi
+          git commit -m "更新今日状态卡 $(TZ=Asia/Shanghai date +%F)"
+          for i in 1 2 3; do git push && break || { git pull --rebase; sleep 5; }; done
