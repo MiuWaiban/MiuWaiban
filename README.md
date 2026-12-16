@@ -6,13 +6,19 @@
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [AutoGreen](https://github.com/MiuWaiban/AutoGreen) | 每日绿色打卡：GitHub Actions 每天固定 10 次提交，保持贡献图常绿 | [![每日绿色打卡](https://github.com/MiuWaiban/AutoGreen/actions/workflows/ci.yml/badge.svg)](https://github.com/MiuWaiban/AutoGreen/actions) |
+| [AutoGreen](https://github.com/MiuWaiban/AutoGreen) | 每日绿色打卡：每天固定 10 次提交保持贡献图常绿，README 里有贡献图贪吃蛇动画每天更新 | [![每日绿色打卡](https://github.com/MiuWaiban/AutoGreen/actions/workflows/ci.yml/badge.svg)](https://github.com/MiuWaiban/AutoGreen/actions) |
 
 ## 🔎 每日探宝
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
 | [open-source-daily](https://github.com/MiuWaiban/open-source-daily) | 每日开源探宝：每天一个值得看的开源项目，偏地图/GIS、数据处理与实用工具 | 每天 09:37 更新 |
+
+## 🖼️ 每日一图
+
+| 项目 | 做什么 | 状态 |
+| --- | --- | --- |
+| [daily-picture](https://github.com/MiuWaiban/daily-picture) | 每天收 NASA 每日天文图与 Bing 每日壁纸，一天一页攒成图册 | 每天 13:37 更新 |
 
 ## 收纳规矩
 
