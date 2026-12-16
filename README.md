@@ -20,7 +20,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [open-source-daily](https://github.com/MiuWaiban/open-source-daily) | 每日开源探宝：每天一个值得看的 GitHub 开源项目，偏地图/GIS、数据处理与实用工具 | 每天 09:37 更新 |
+| [open-source-daily](https://github.com/MiuWaiban/open-source-daily) | 每日开源探宝：每天一个值得看的 GitHub 开源项目，偏地图/GIS、数据处理与实用工具 | 每天 09:07 更新 |
 
 ## 🏆 探宝部署
 
@@ -34,15 +34,15 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [daily-picture](https://github.com/MiuWaiban/daily-picture) | 每日一图：NASA 天文图、Bing 壁纸、向日葵卫星中国区云图，一天一页 | 每天 13:37 更新 |
-| [daily-art](https://github.com/MiuWaiban/daily-art) | 每日程序画：以日期为种子生成分形/流场图案，一年一本画册 | 每天 14:37 更新 |
+| [daily-picture](https://github.com/MiuWaiban/daily-picture) | 每日一图：NASA 天文图、Bing 壁纸、向日葵卫星中国区云图，一天一页 | 每天 12:37 更新 |
+| [daily-art](https://github.com/MiuWaiban/daily-art) | 每日程序画：以日期为种子生成分形/流场图案，一年一本画册 | 每天 13:37 更新 |
 
 ## 🛰️ 天文与地球
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：十城过境时间与肉眼可见性 | 每天 08:37 更新 |
-| [earthquake-daily](https://github.com/MiuWaiban/earthquake-daily) | 每日地震速报：中国地震台网昨日记录，累积 CSV 数据 | 每天 08:07 更新 |
+| [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：十城过境时间与肉眼可见性 | 每天 08:07 更新 |
+| [earthquake-daily](https://github.com/MiuWaiban/earthquake-daily) | 每日地震速报：中国地震台网昨日记录，累积 CSV 数据 | 每天 07:37 更新 |
 
 ## 收纳规矩
 
