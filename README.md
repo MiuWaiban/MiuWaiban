@@ -8,6 +8,10 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 <img src="https://raw.githubusercontent.com/MiuWaiban/daily-picture/main/pictures/2026-12-16-cloud.jpg" width="49%" alt="向日葵卫星中国区云图 2026-12-16"> <img src="https://raw.githubusercontent.com/MiuWaiban/daily-art/main/art/2026/12/2026-12-16.jpg" width="49%" alt="每日程序画 2026-12-16">
 <!-- TODAY:END -->
 
+<!-- HEALTH:START -->
+🩺 仓库健康：12 个仓库近 7 天运行 22 次，成功率 100%，无异常 · [周报 2026-12-16](health/2026-12-16.md)
+<!-- HEALTH:END -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiuWaiban/MiuWaiban/main/profile-3d-contrib/profile-night-green.svg">
   <img alt="3D 贡献图" src="https://raw.githubusercontent.com/MiuWaiban/MiuWaiban/main/profile-3d-contrib/profile-green-animate.svg">
