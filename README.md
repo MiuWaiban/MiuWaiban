@@ -56,8 +56,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 | [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：中国上空过境时段与肉眼可见性 | 每天 08:07 更新 |
 | [earthquake-daily](https://github.com/MiuWaiban/earthquake-daily) | 每日地震速报：中国地震台网昨日记录+地震声化音频，累积 CSV | 每天 07:37 更新 |
 | [quake-world](https://github.com/MiuWaiban/quake-world) | 全球强震地图日报：过去 24 小时全球 M5+ 地震地图与表格 | 每天 07:17 更新 |
-| [daily-sky](https://github.com/MiuWaiban/daily-sky) | 月相与行星卡：今日月相图+五大行星可见性 | 每天 07:47 更新 |
-| [daily-starmap](https://github.com/MiuWaiban/daily-starmap) | 当晚星图：今晚 22 点的星空渲染图 | 每天 16:37 更新 |
+| [daily-sky](https://github.com/MiuWaiban/daily-sky) | 每日天象：月相与行星卡+当晚星图 | 每天 07:47、16:37 更新 |
 
 ## 📚 知识与灵感
 
@@ -76,7 +75,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [造物工坊图册](https://miuwaiban.github.io) | 图册画廊站：每日图册按月翻页浏览 | 每天 14:17 更新 |
+| [造物工坊图册](https://miuwaiban.github.io) | 图册画廊站：全部图片仓按月翻页浏览 | 每天 17:47 更新 |
 
 ## 📅 年度回顾
 
