@@ -1,0 +1,24 @@
+name: 年度回顾
+on:
+  schedule:
+    - cron: "37 13 31 12 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  annual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: 生成年度回顾
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 annual.py
+      - name: 提交更新
+        run: |
+          git config user.name "MiuWaiban"
+          git config user.email "369695185+MiuWaiban@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "无变化"; exit 0; fi
+          git commit -m "生成年度回顾 $(TZ=Asia/Shanghai date +%Y)"
+          for i in 1 2 3; do git push && break || { git pull --rebase; sleep 5; }; done
