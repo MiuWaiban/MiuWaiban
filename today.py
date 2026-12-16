@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""造物工坊今日状态卡：汇总打卡目标、昨日地震、今日 ISS、今日月相、今日探宝，生成状态卡 SVG 并刷新主页图册。"""
+"""造物工坊今日状态卡：汇总打卡目标、昨日地震、今日 ISS、今日月相、节气、今日探宝，生成状态卡 SVG 并刷新主页图册。"""
 import hashlib, re, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
@@ -73,6 +73,22 @@ def main():
             if m_age:
                 moon_line += f"（月龄 {m_age.group(1)} 天）"
 
+    # 节气（来自 solar-term README 的今日块）
+    solar_line = "节气：更新中"
+    solar_md = fetch(f"{RAW}/solar-term/main/README.md")
+    if solar_md:
+        m_block = re.search(r"<!-- TODAY:START -->(.*?)<!-- TODAY:END -->", solar_md, flags=re.S)
+        block = m_block.group(1) if m_block else solar_md
+        m_countdown = re.search(r"距([^\s*，。]+)还有\s*(\d+)\s*天(?:（[^）]*）)?，今处([^\s*，。]+)节气", block)
+        m_today_term = re.search(r"今日([^\s*，。]+)，\d{2}:\d{2} 交节", block)
+        m_festival = re.search(r"今日([^\s*，。]+)；下一节气([^\s*，。]+)在\s*(\d+)\s*天后", block)
+        if m_countdown:
+            solar_line = f"节气：距{m_countdown.group(1)} {m_countdown.group(2)} 天，今处{m_countdown.group(3)}"
+        elif m_today_term:
+            solar_line = f"节气：今日{m_today_term.group(1)}交节"
+        elif m_festival:
+            solar_line = f"节气：今日{m_festival.group(1)}，距{m_festival.group(2)} {m_festival.group(3)} 天"
+
     # 今日探宝
     pick_line = "今日探宝：09:07 更新"
     entry = fetch(f"{RAW}/open-source-daily/main/entries/{today.isoformat()}.md")
@@ -86,6 +102,7 @@ def main():
         quake_line,
         iss_line,
         moon_line,
+        solar_line,
         pick_line,
     ]
 
@@ -98,9 +115,9 @@ def main():
             f'<text x="28" y="{92 + i*30}" font-size="15" fill="{fg}">{l}</text>' for i, l in enumerate(lines)
         )
         return (
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="258">'
-            f'<rect width="640" height="258" rx="12" fill="{bg}" stroke="{sub}" stroke-opacity="0.35"/>'
-            f'<rect width="8" height="258" rx="4" fill="{accent}"/>'
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="288">'
+            f'<rect width="640" height="288" rx="12" fill="{bg}" stroke="{sub}" stroke-opacity="0.35"/>'
+            f'<rect width="8" height="288" rx="4" fill="{accent}"/>'
             f'<text x="28" y="44" font-size="19" font-weight="bold" fill="{fg}">今日状态 · {today.isoformat()}</text>'
             f'<text x="28" y="68" font-size="12" fill="{sub}">造物工坊每日自动汇总（北京时间 {now_cst:%H:%M} 更新）</text>'
             f"{rows}</svg>"
