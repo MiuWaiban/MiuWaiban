@@ -2,6 +2,12 @@
 
 MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事，新项目建好后登记到对应分类。
 
+<!-- TODAY:START -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/today-dark.svg"><img src="assets/today.svg" alt="今日状态卡"></picture>
+
+<img src="https://raw.githubusercontent.com/MiuWaiban/daily-picture/main/pictures/2026-12-16-cloud.jpg" width="49%" alt="向日葵卫星中国区云图 2026-12-16"> <img src="https://raw.githubusercontent.com/MiuWaiban/daily-art/main/art/2026/12/2026-12-16.jpg" width="49%" alt="每日程序画 2026-12-16">
+<!-- TODAY:END -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiuWaiban/MiuWaiban/main/profile-3d-contrib/profile-night-green.svg">
   <img alt="3D 贡献图" src="https://raw.githubusercontent.com/MiuWaiban/MiuWaiban/main/profile-3d-contrib/profile-green-animate.svg">
