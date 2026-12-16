@@ -63,6 +63,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
 | [wiki-daily](https://github.com/MiuWaiban/wiki-daily) | 维基每日精选：中文维基特色条目摘要存档 | 每天 07:07 更新 |
+| [town-gazette](https://github.com/MiuWaiban/town-gazette) | 虚构小镇日报：云杉镇日常模拟小报 | 每天 07:27 更新 |
 
 ## 🎲 每日消遣
 
