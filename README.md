@@ -1,24 +1,26 @@
 # 造物工坊
 
-这里收纳我的 GitHub 项目，按用途分类登记。新项目建好后都会收进对应分类。
+MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事，新项目建好后登记到对应分类。
 
-## 🤖 自动化与打卡
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiuWaiban/MiuWaiban/main/profile-3d-contrib/profile-night-green.svg">
+  <img alt="3D 贡献图" src="https://raw.githubusercontent.com/MiuWaiban/MiuWaiban/main/profile-3d-contrib/profile-green-animate.svg">
+</picture>
+
+上图是 3D 贡献图：格子越绿、楼越高，每天 00:47 自动更新。
+
+## 🌱 打卡与主页装饰
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [AutoGreen](https://github.com/MiuWaiban/AutoGreen) | 每日绿色打卡：每天固定 10 次提交保持贡献图常绿，README 里有贡献图贪吃蛇动画每天更新 | [![每日绿色打卡](https://github.com/MiuWaiban/AutoGreen/actions/workflows/ci.yml/badge.svg)](https://github.com/MiuWaiban/AutoGreen/actions) |
+| [AutoGreen](https://github.com/MiuWaiban/AutoGreen) | 每日绿色打卡：格数随日期变化（8–44 次），README 里有贡献图贪吃蛇动画 | 每天运行 |
+| 3D 贡献图 | 本页上方的 3D 城市图，由本仓库工作流生成到 `profile-3d-contrib/` | 每天 00:47 更新 |
 
 ## 🔎 每日探宝
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [open-source-daily](https://github.com/MiuWaiban/open-source-daily) | 每日开源探宝：每天一个值得看的开源项目，偏地图/GIS、数据处理与实用工具 | 每天 09:37 更新 |
-
-## 🖼️ 每日一图
-
-| 项目 | 做什么 | 状态 |
-| --- | --- | --- |
-| [daily-picture](https://github.com/MiuWaiban/daily-picture) | 每天收 NASA 每日天文图与 Bing 每日壁纸，一天一页攒成图册 | 每天 13:37 更新 |
+| [open-source-daily](https://github.com/MiuWaiban/open-source-daily) | 每日开源探宝：每天一个值得看的 GitHub 开源项目，偏地图/GIS、数据处理与实用工具 | 每天 09:37 更新 |
 
 ## 🏆 探宝部署
 
@@ -28,8 +30,22 @@
 | --- | --- | --- |
 | （待首个部署） | — | 2027-01-01 首次评选 |
 
+## 🖼️ 每日图册
+
+| 项目 | 做什么 | 状态 |
+| --- | --- | --- |
+| [daily-picture](https://github.com/MiuWaiban/daily-picture) | 每日一图：NASA 天文图、Bing 壁纸、向日葵卫星中国区云图，一天一页 | 每天 13:37 更新 |
+| [daily-art](https://github.com/MiuWaiban/daily-art) | 每日程序画：以日期为种子生成分形/流场图案，一年一本画册 | 每天 14:37 更新 |
+
+## 🛰️ 天文与地球
+
+| 项目 | 做什么 | 状态 |
+| --- | --- | --- |
+| [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：十城过境时间与肉眼可见性 | 每天 08:37 更新 |
+| [earthquake-daily](https://github.com/MiuWaiban/earthquake-daily) | 每日地震速报：中国地震台网昨日记录，累积 CSV 数据 | 每天 08:07 更新 |
+
 ## 收纳规矩
 
-- 新仓库按用途归入分类：自动化与打卡、每日探宝、工具、地图与数据、学习记录；没有合适分类时新建一类。
-- 每个项目登记一行：名字、做什么、状态，点名字进仓库。
-- 仓库本身保持一仓一事，不把不相关的项目塞进同一个仓库。
+- 新仓库建好后登记到对应分类（打卡与主页装饰 / 每日探宝 / 探宝部署 / 每日图册 / 天文与地球 / 工具 / 地图与数据 / 学习记录）
+- 一仓一事：一个仓库只做一件事，不往老仓库里塞新功能
+- 探宝月度部署每个一个独立仓库，用项目原名命名，登记到「探宝部署」分类并标注部署月份
