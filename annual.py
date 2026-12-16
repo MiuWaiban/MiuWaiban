@@ -104,6 +104,9 @@ def main():
     puzzles = count_files("daily-puzzle", "puzzles/", ".png")
     musics = count_files("daily-music", "music/", ".wav")
     wikis = count_files("wiki-daily", "entries/", ".md")
+    solar_cards = len([p for p in tree_paths("solar-term") if re.fullmatch(rf"cards/{y}-\d{{2}}-\d{{2}}\.png", p)])
+    cloud_anims = len([p for p in tree_paths("daily-picture") if re.fullmatch(rf"cloud-anim/{y}-\d{{2}}-\d{{2}}\.gif", p)])
+    wallpapers = len([p for p in tree_paths("daily-art") if re.fullmatch(rf"wallpapers/{y}-\d{{2}}-desktop\.jpg", p)])
 
     # 全球强震：汇总 quake-world 全年日报（每期为过去 24 小时 M5+，按期累加）
     qw_pages = [p for p in tree_paths("quake-world") if p.startswith("daily/") and p.endswith(".md") and f"/{y}/" in p]
@@ -147,6 +150,8 @@ def main():
         f"- 每日程序画：{len(arts)} 幅",
         f"- 每日地形山水画：{terrains} 张",
         f"- 每日地图投影画：{projections} 张",
+        f"- 云图动画：{cloud_anims} 支",
+        f"- 月历壁纸：{wallpapers} 张",
         "",
         "## 🛰️ 天文与地球",
         "",
@@ -163,6 +168,7 @@ def main():
         "## 📚 知识与灵感",
         "",
         f"- 维基每日精选：{wikis} 期",
+        f"- 节气诗词卡：{solar_cards} 张",
         "",
         "---",
         "",
