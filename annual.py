@@ -94,6 +94,32 @@ def main():
         text = raw(f"https://raw.githubusercontent.com/MiuWaiban/iss-over-china/main/{p}") or ""
         visible += text.count("✅")
 
+    # 新仓全年产量（按文件计数）
+    def count_files(repo, prefix, suffix):
+        return len([p for p in tree_paths(repo) if p.startswith(prefix) and p.endswith(suffix) and f"/{y}/" in p])
+
+    terrains = count_files("daily-terrain", "terrain/", ".jpg")
+    projections = count_files("daily-map-projection", "maps/", ".jpg")
+    starmaps = count_files("daily-starmap", "sky/", ".png")
+    puzzles = count_files("daily-puzzle", "puzzles/", ".png")
+    musics = count_files("daily-music", "music/", ".wav")
+    wikis = count_files("wiki-daily", "entries/", ".md")
+
+    # 全球强震：汇总 quake-world 全年日报（每期为过去 24 小时 M5+，按期累加）
+    qw_pages = [p for p in tree_paths("quake-world") if p.startswith("daily/") and p.endswith(".md") and f"/{y}/" in p]
+    qw_total, qw_max, qw_max_where = 0, 0.0, ""
+    for p in sorted(qw_pages):
+        text = raw(f"https://raw.githubusercontent.com/MiuWaiban/quake-world/main/{p}") or ""
+        m = re.search(r"共 \*\*(\d+) 起\*\*", text)
+        if m:
+            qw_total += int(m.group(1))
+        for row in re.finditer(r"\|\s*M(\d+\.\d+)\s*\|\s*([^|]+?)\s*\|", text):
+            mag = float(row.group(1))
+            if mag > qw_max:
+                qw_max, qw_max_where = mag, row.group(2).strip()
+    qw_line = (f"全球强震（M5+）：全年日报累计 {qw_total} 起，最大 M{qw_max:.1f}"
+               + (f"（{qw_max_where}）" if qw_max_where else "")) if qw_pages else "全球强震：数据更新中"
+
     lines = [
         f"# 造物工坊 · {year} 年度回顾",
         "",
@@ -119,11 +145,24 @@ def main():
         "",
         f"- 每日一图收录：{len(pics)} 张（含卫星云图 {len(clouds)} 张）",
         f"- 每日程序画：{len(arts)} 幅",
+        f"- 每日地形山水画：{terrains} 张",
+        f"- 每日地图投影画：{projections} 张",
         "",
         "## 🛰️ 天文与地球",
         "",
         f"- 地震速报：{quake_line}",
+        f"- {qw_line}",
         f"- ISS 中国过境：全年肉眼可见共 {visible} 次",
+        f"- 当晚星图：{starmaps} 张",
+        "",
+        "## 🎲 每日消遣",
+        "",
+        f"- 每日谜题：{puzzles} 期",
+        f"- 每日程序作曲：{musics} 首",
+        "",
+        "## 📚 知识与灵感",
+        "",
+        f"- 维基每日精选：{wikis} 期",
         "",
         "---",
         "",
