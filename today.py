@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""造物工坊今日状态卡：汇总打卡目标、昨日地震、今晚 ISS、今日探宝，生成状态卡 SVG 并刷新主页图册。"""
+"""造物工坊今日状态卡：汇总打卡目标、昨日地震、今日 ISS、今日月相、今日探宝，生成状态卡 SVG 并刷新主页图册。"""
 import hashlib, re, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
@@ -61,6 +61,18 @@ def main():
         else:
             iss_line = "今日 ISS：中国境内无肉眼可见过境"
 
+    # 今日月相（来自 daily-sky 今日页）
+    moon_line = "今日月相：更新中"
+    sky_md = fetch(f"{RAW}/daily-sky/main/daily/{today:%Y}/{today:%m}/{today.isoformat()}.md")
+    if sky_md:
+        m_name = re.search(r"- 月相：\*\*([^*]+)\*\*", sky_md)
+        m_illum = re.search(r"- 照亮比例：([\d.]+%)", sky_md)
+        m_age = re.search(r"- 月龄：([\d.]+) 天", sky_md)
+        if m_name and m_illum:
+            moon_line = f"今日月相：{m_name.group(1).strip()}，照亮 {m_illum.group(1)}"
+            if m_age:
+                moon_line += f"（月龄 {m_age.group(1)} 天）"
+
     # 今日探宝
     pick_line = "今日探宝：09:07 更新"
     entry = fetch(f"{RAW}/open-source-daily/main/entries/{today.isoformat()}.md")
@@ -73,6 +85,7 @@ def main():
         f"今日打卡目标：{target} 格（全天自动补齐）",
         quake_line,
         iss_line,
+        moon_line,
         pick_line,
     ]
 
@@ -85,9 +98,9 @@ def main():
             f'<text x="28" y="{92 + i*30}" font-size="15" fill="{fg}">{l}</text>' for i, l in enumerate(lines)
         )
         return (
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="228">'
-            f'<rect width="640" height="228" rx="12" fill="{bg}" stroke="{sub}" stroke-opacity="0.35"/>'
-            f'<rect width="8" height="228" rx="4" fill="{accent}"/>'
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="258">'
+            f'<rect width="640" height="258" rx="12" fill="{bg}" stroke="{sub}" stroke-opacity="0.35"/>'
+            f'<rect width="8" height="258" rx="4" fill="{accent}"/>'
             f'<text x="28" y="44" font-size="19" font-weight="bold" fill="{fg}">今日状态 · {today.isoformat()}</text>'
             f'<text x="28" y="68" font-size="12" fill="{sub}">造物工坊每日自动汇总（北京时间 {now_cst:%H:%M} 更新）</text>'
             f"{rows}</svg>"
