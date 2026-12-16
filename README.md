@@ -50,6 +50,10 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 | [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：十城过境时间与肉眼可见性 | 每天 08:07 更新 |
 | [earthquake-daily](https://github.com/MiuWaiban/earthquake-daily) | 每日地震速报：中国地震台网昨日记录，累积 CSV 数据 | 每天 07:37 更新 |
 
+## 📅 年度回顾
+
+- [2026 年度回顾](reviews/2026.md)：打卡、探宝、图册、地震与 ISS 全年汇总，每年 12 月 31 日自动生成
+
 ## 收纳规矩
 
 - 新仓库建好后登记到对应分类（打卡与主页装饰 / 每日探宝 / 探宝部署 / 每日图册 / 天文与地球 / 工具 / 地图与数据 / 学习记录）
