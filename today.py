@@ -44,23 +44,22 @@ def main():
         else:
             quake_line = "昨日地震：无记录（平静的一天）"
 
-    # 今晚 ISS 乌鲁木齐可见过境
+    # 今日 ISS 全国可见过境
     iss_line = "今日 ISS：过境表更新中"
     iss_md = fetch(f"{RAW}/iss-over-china/main/passes/{today:%Y}/{today:%m}/{today.isoformat()}.md")
     if iss_md:
-        sec = iss_md.split("## 乌鲁木齐")
-        if len(sec) > 1:
-            vis = [l for l in sec[1].split("##")[0].splitlines() if "✅" in l]
-            if vis:
-                def elev(l):
-                    cells = [c.strip() for c in l.strip().strip("|").split("|")]
-                    try: return float(cells[3].replace("°", ""))
-                    except Exception: return 0
-                best = max(vis, key=elev)
-                cells = [c.strip() for c in best.strip().strip("|").split("|")]
-                iss_line = f"今日 ISS：乌鲁木齐 {len(vis)} 次肉眼可见，最佳 {cells[1][:5]}（{cells[3]}）"
-            else:
-                iss_line = "今日 ISS：乌鲁木齐无肉眼可见过境"
+        vis_rows = []
+        for l in iss_md.splitlines():
+            if l.startswith("|") and "✅" in l:
+                cells = [c.strip() for c in l.strip().strip("|").split("|")]
+                if len(cells) >= 3:
+                    try: vis_rows.append((float(cells[2].replace("°", "")), cells[1]))
+                    except Exception: pass
+        if vis_rows:
+            el, tm = max(vis_rows)
+            iss_line = f"今日 ISS：中国境内 {len(vis_rows)} 次肉眼可见，最佳 {tm}（{el:.0f}°）"
+        else:
+            iss_line = "今日 ISS：中国境内无肉眼可见过境"
 
     # 今日探宝
     pick_line = "今日探宝：09:07 更新"
