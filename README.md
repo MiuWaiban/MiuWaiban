@@ -47,7 +47,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：十城过境时间与肉眼可见性 | 每天 08:07 更新 |
+| [iss-over-china](https://github.com/MiuWaiban/iss-over-china) | ISS 中国上空过境日报：中国上空过境时段与肉眼可见性 | 每天 08:07 更新 |
 | [earthquake-daily](https://github.com/MiuWaiban/earthquake-daily) | 每日地震速报：中国地震台网昨日记录，累积 CSV 数据 | 每天 07:37 更新 |
 
 ## 📅 年度回顾
