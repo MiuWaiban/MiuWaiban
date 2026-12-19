@@ -5,7 +5,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 <!-- TODAY:START -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/today-dark.svg"><img src="assets/today.svg" alt="今日状态卡"></picture>
 
-<img src="https://raw.githubusercontent.com/MiuWaiban/daily-picture/main/pictures/2026-12-17-cloud.jpg" width="49%" alt="向日葵卫星中国区云图 2026-12-17"> <img src="https://raw.githubusercontent.com/MiuWaiban/daily-art/main/art/2026/12/2026-12-18.jpg" width="49%" alt="每日程序画 2026-12-18">
+<img src="https://raw.githubusercontent.com/MiuWaiban/daily-picture/main/pictures/2026-12-18-cloud.jpg" width="49%" alt="向日葵卫星中国区云图 2026-12-18"> <img src="https://raw.githubusercontent.com/MiuWaiban/daily-art/main/art/2026/12/2026-12-18.jpg" width="49%" alt="每日程序画 2026-12-18">
 <!-- TODAY:END -->
 
 <!-- HEALTH:START -->
