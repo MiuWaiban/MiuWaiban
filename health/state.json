@@ -1,52 +1,72 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-21",
   "repos": {
     "AutoGreen": {
-      "size_kb": 21,
+      "size_kb": 36,
       "stars": 0
     },
     "daily-art": {
-      "size_kb": 0,
+      "size_kb": 1839,
       "stars": 0
     },
     "daily-map-projection": {
-      "size_kb": 0,
+      "size_kb": 541,
+      "stars": 0
+    },
+    "daily-music": {
+      "size_kb": 14660,
       "stars": 0
     },
     "daily-picture": {
-      "size_kb": 0,
+      "size_kb": 32123,
       "stars": 0
     },
     "daily-puzzle": {
-      "size_kb": 0,
+      "size_kb": 824,
       "stars": 0
     },
     "daily-sky": {
-      "size_kb": 0,
+      "size_kb": 720,
+      "stars": 0
+    },
+    "daily-terrain": {
+      "size_kb": 839,
       "stars": 0
     },
     "earthquake-daily": {
-      "size_kb": 0,
+      "size_kb": 2190,
       "stars": 0
     },
     "iss-over-china": {
-      "size_kb": 0,
+      "size_kb": 12,
       "stars": 0
     },
     "MiuWaiban": {
-      "size_kb": 53,
+      "size_kb": 138,
       "stars": 0
     },
     "MiuWaiban.github.io": {
-      "size_kb": 0,
+      "size_kb": 36,
       "stars": 0
     },
     "open-source-daily": {
-      "size_kb": 6,
+      "size_kb": 26,
       "stars": 0
     },
     "quake-world": {
-      "size_kb": 0,
+      "size_kb": 400,
+      "stars": 0
+    },
+    "solar-term": {
+      "size_kb": 523,
+      "stars": 0
+    },
+    "town-gazette": {
+      "size_kb": 18,
+      "stars": 0
+    },
+    "wiki-daily": {
+      "size_kb": 368,
       "stars": 0
     }
   }
