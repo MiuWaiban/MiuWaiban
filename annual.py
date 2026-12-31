@@ -32,7 +32,8 @@ def tree_paths(repo):
 
 def main():
     now = datetime.now(CST)
-    year = now.year
+    # 定时可能延迟到次年1月上旬才跑：那时仍统计上一年；REVIEW_YEAR 可手动指定
+    year = int(os.environ.get("REVIEW_YEAR") or (now.year - 1 if now.month == 1 and now.day <= 7 else now.year))
     y = str(year)
 
     # AutoGreen 全年打卡
