@@ -38,7 +38,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 
 | 项目 | 做什么 | 状态 |
 | --- | --- | --- |
-| （待首个部署） | 每月从上月候选里挑呼声最高的一个部署到独立仓库 | 2027 年 1 月 1 日首次评选 |
+| [deckgl-grid-lab](https://github.com/MiuWaiban/deckgl-grid-lab) | deck.gl 栅格实验站：GPU 画模拟采样点、六边形/网格聚合、热力与站点扇区（[在线体验](https://miuwaiban.github.io/deckgl-grid-lab/)） | 2027 年 1 月已部署 |
 
 ## 🖼️ 每日图册
 
