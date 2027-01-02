@@ -5,7 +5,7 @@ MiuWaiban 的 GitHub 项目收纳目录：按用途分类登记，一仓一事�
 <!-- TODAY:START -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/today-dark.svg"><img src="assets/today.svg" alt="今日状态卡"></picture>
 
-<img src="https://raw.githubusercontent.com/MiuWaiban/daily-art/main/art/2027/01/2027-01-01.jpg" width="49%" alt="每日程序画 2027-01-01">
+<img src="https://raw.githubusercontent.com/MiuWaiban/daily-art/main/art/2027/01/2027-01-02.jpg" width="49%" alt="每日程序画 2027-01-02">
 <!-- TODAY:END -->
 
 <!-- HEALTH:START -->
